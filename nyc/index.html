@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clear Steps to Sell Your Home</title>
+<meta name="claude:search" content="An interactive seller's guide from a real estate team showing the clear steps to selling a home in New York City, in four phases: prepare, launch, under contract with board package and approval, and sold. Sellers click through each phase to see what the team does and why it matters. Black and white luxury brokerage look with a team section and a checklist for the listing meeting. Also known as a pre-listing presentation, home selling roadmap or seller timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bk:#000;--wh:#fff;--st:#ebe6da;--gr:#6b6b6b;--ln:#d9d9d9;--bl:#c9a961;--y:#c9a961;--yd:#a8873f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--wh);color:var(--bk);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:Jost,Futura,"Century Gothic",sans-serif;font-weight:300;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,7vw,76px);letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:22px;font-weight:400}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,18px)}
+.in{max-width:1180px;margin:0 auto}
+/* hero */
+.hero{background:var(--bk);color:var(--wh);padding-top:28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:clamp(40px,7vw,96px)}
+.logo{display:block;width:clamp(230px,34vw,400px);height:auto}
+.rosen{font-size:30px;line-height:.8;text-align:center}
+.rosen small{display:block;font-size:13px;letter-spacing:.2em;margin-top:4px}
+.sep{width:1px;height:38px;background:#555}
+.cmp{font-size:20px;font-weight:400;letter-spacing:.32em}
+.for{font-size:14px;color:#bbb}
+.for b{color:var(--wh);font-weight:500}
+.lede{font-size:clamp(17px,1.6vw,20px);color:#cfcfcf;max-width:56ch;margin-top:22px}
+/* path */
+.path{margin-top:clamp(40px,6vw,72px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.path:before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:#444}
+.path .fill{position:absolute;left:0;top:26px;height:3px;background:var(--y);transition:width .5s ease}
+.ph{all:unset;cursor:pointer;position:relative;padding:0 10px 8px 0;display:block}
+.ph .dot{width:56px;height:56px;border-radius:50%;border:1px solid #555;background:var(--bk);display:grid;place-items:center;font:300 22px Jost,sans-serif;color:#aaa;transition:.3s}
+.ph .nm{display:block;font:400 clamp(17px,2vw,24px)/1.15 Jost,sans-serif;margin-top:16px;color:#aaa}
+.ph .wk{display:block;font-size:13px;color:#888;margin-top:4px}
+.ph[aria-selected=true] .dot{background:var(--y);color:var(--bk);border-color:var(--y)}
+.ph[aria-selected=true] .nm{color:var(--wh)}
+.ph.done .dot{border-color:var(--y);color:var(--y)}
+.ph:focus-visible .dot{outline:2px solid var(--bl);outline-offset:4px}
+/* phase panel */
+.panel{background:var(--wh)}
+.phead .k{color:var(--yd)!important;letter-spacing:.12em;text-transform:uppercase;font-size:12px!important}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:end;padding-bottom:28px;border-bottom:1px solid var(--bk)}
+.phead .k{font-size:14px;color:var(--gr);margin-bottom:12px}
+.phead p{font-size:18px;color:#333}
+.steps{list-style:none;margin:0;padding:0}
+.step{border-bottom:1px solid var(--ln)}
+.step button{all:unset;cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr) 28px;gap:14px;align-items:center;width:100%;padding:20px 0;box-sizing:border-box}
+.step button:focus-visible{outline:2px solid var(--bl);outline-offset:2px}
+.step .n{font:300 20px Jost,sans-serif;color:var(--gr)}
+.step .t{font:400 clamp(18px,2vw,22px)/1.3 Jost,sans-serif}
+.step .pl{width:28px;height:28px;position:relative}
+.step .pl:before,.step .pl:after{content:"";position:absolute;left:6px;right:6px;top:13px;height:1.5px;background:var(--bk);transition:.25s}
+.step .pl:after{transform:rotate(90deg)}
+.step.open .pl:after{transform:rotate(0)}
+.step.open .n{color:var(--yd)}
+.step .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.step.open .body{grid-template-rows:1fr}
+.step .body>div{overflow:hidden}
+.step .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:0 0 26px 58px}
+.step .two h4{margin:0 0 6px;font:500 13px Inter,sans-serif;color:var(--gr)}
+.step .two p{color:#222}
+.pnav{display:flex;justify-content:space-between;gap:12px;margin-top:36px;flex-wrap:wrap}
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border:1px solid var(--bk);font:500 15px Inter,sans-serif;transition:.2s}
+.btn:hover{background:var(--bk);color:var(--wh)}
+.btn.solid{background:var(--bk);color:var(--y)}
+.btn.solid:hover{background:#333}
+.btn:focus-visible{outline:2px solid var(--bl);outline-offset:3px}
+.btn[hidden]{display:none}
+/* launch */
+.launch{background:var(--st)}
+.lgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:40px;background:var(--bk);border:2px solid var(--bk)}
+.lg{background:var(--st);padding:28px 26px 32px}
+.lg .s{font:300 64px/1 Jost,sans-serif}
+.lg h3{margin:18px 0 10px}
+.lg p{color:#333}
+.lg.live{background:var(--bk);color:var(--wh)}
+.lg.live .s{color:var(--y)}
+.lg.live p{color:#d4d4d4}
+.lintro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.lintro p{font-size:18px;color:#333}
+/* what you get */
+.get{background:var(--bk);color:var(--wh)}
+.get .lintro p{color:#cfcfcf}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:44px}
+.phone{border:1px solid #333;border-radius:26px;padding:12px;background:#0d0d0d}
+.scr{border-radius:16px;overflow:hidden;background:#151515;aspect-ratio:9/15;display:flex;flex-direction:column}
+.cap{margin-top:16px}.cap h3{color:var(--y)}.cap p{color:#cfcfcf;margin-top:6px;font-size:15px}
+.m-hero{flex:0 0 44%;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.1)),repeating-linear-gradient(135deg,#2a2723 0 14px,#24211d 14px 28px);padding:14px;display:flex;flex-direction:column;justify-content:flex-end}
+.m-hero small{font-size:9px;letter-spacing:.12em;color:#bbb;text-transform:uppercase}
+.m-hero b{font:300 17px/1.15 Jost,sans-serif;color:#fff;margin-top:4px}.m-hero b i{font-style:normal;color:var(--y)}
+.m-price{background:#000;color:var(--y);font:300 20px Jost,sans-serif;text-align:center;padding:8px}
+.m-tabs{display:flex;gap:5px;padding:10px 10px 6px}.m-tabs span{font-size:9px;border:1px solid #333;padding:4px 6px;color:#aaa}.m-tabs span:first-child{background:#fff;color:#000;border-color:#fff}
+.m-row{margin:0 10px;border-bottom:1px solid #262626;padding:7px 0;font-size:10px;color:#ccc;display:flex;justify-content:space-between}
+.m-lock{margin:auto 10px 10px;background:var(--y);color:#000;font-size:10px;font-weight:600;text-align:center;padding:8px}
+.m-bars{display:flex;gap:3px;padding:10px 12px 0}.m-bars i{flex:1;height:2px;background:#333}.m-bars i.on{background:var(--y)}
+.m-rep{padding:18px 14px;flex:1;display:flex;flex-direction:column;justify-content:center}
+.m-rep small{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+.m-rep .big{font:300 46px/1 Jost,sans-serif;color:var(--y);margin:8px 0 4px}
+.m-rep p{font-size:11px;color:#bbb}
+.m-log{padding:12px 10px}.m-log small{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+.m-log table{width:100%;border-collapse:collapse;margin-top:8px;font-size:9.5px;color:#ccc}
+.m-log th{text-align:left;color:#000;background:var(--y);padding:4px;font-weight:600}
+.m-log td{padding:5px 4px;border-bottom:1px solid #262626;vertical-align:top}
+.get .note{color:#8d8d8d}
+@media(max-width:820px){.phones{grid-template-columns:minmax(0,1fr);max-width:340px;margin-inline:auto}}
+/* team */
+.team{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.team>div:first-child p{margin-top:18px;color:#333;font-size:17px}
+.mem img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#111}
+.mem h3{margin-top:18px}
+.mem .r{font-size:14px;color:var(--gr)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--y);margin-top:16px}
+.stats div{padding:14px 8px 0 0}
+.stats b{display:block;font:300 clamp(26px,2.6vw,34px)/1.1 Jost,sans-serif}
+.stats small{font-size:13px;color:var(--gr)}
+.note{font-size:13px;color:var(--gr);margin-top:28px}
+/* ready + contact */
+.ready{background:var(--bk);color:var(--wh)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px)}
+.chk{list-style:none;padding:0;margin:28px 0 0}
+.chk li{border-top:1px solid #333}
+.chk label{display:flex;gap:16px;align-items:center;min-height:60px;cursor:pointer;font-size:17px}
+.chk input{appearance:none;width:24px;height:24px;border:1px solid #888;flex:none;display:grid;place-items:center;margin:0;cursor:pointer}
+.chk input:checked{background:var(--y);border-color:var(--y)}
+.chk input:checked:after{content:"";width:10px;height:6px;border:solid var(--bk);border-width:0 0 2px 2px;transform:rotate(-45deg) translate(1px,-1px)}
+.chk input:focus-visible{outline:2px solid var(--bl);outline-offset:3px}
+.chk input:checked+span{color:#999;text-decoration:line-through}
+.contact p{color:#cfcfcf;font-size:17px;margin-top:18px}
+.contact .lines{margin-top:28px;border-top:1px solid #333}
+.contact .lines div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid #333;flex-wrap:wrap}
+.contact .lines span{color:#999;font-size:14px}
+.contact .btn{border-color:var(--y);background:var(--y);color:var(--bk);margin-top:28px}
+.contact .btn:hover{background:var(--wh);color:var(--bk)}
+footer{background:var(--bk);color:#888;font-size:13px;border-top:1px solid #222}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){
+ .phead,.lintro,.rgrid{grid-template-columns:minmax(0,1fr)}
+ .team{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .team>div:first-child{grid-column:1/-1}
+ .lgrid{grid-template-columns:minmax(0,1fr)}
+ .step .two{grid-template-columns:minmax(0,1fr);gap:14px;padding-left:58px}
+}
+@media(max-width:560px){
+ .path .dot{width:44px;height:44px;font-size:18px}
+ .path:before{top:21px}.path .fill{top:20px}
+ .ph .wk{display:none}
+ .team{grid-template-columns:minmax(0,1fr)}
+ .step .two{padding-left:0}
+ .sep{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="in">
+  <div class="top">
+   <img class="logo" src="logo.png" alt="JTC Team at Compass">
+   <div class="for" id="for" hidden>Prepared for <b id="who"></b></div>
+  </div>
+  <h1>The clear steps we take<br>to sell <b style="font-weight:400;color:var(--y)">your home.</b></h1>
+  <p class="lede">Selling a home should never feel like guesswork. Here is exactly what our team does, in order, from the day we meet to the day you hand over the keys. Tap any phase to see the detail.</p>
+  <div class="path" role="tablist" aria-label="Phases of your sale" id="path"><div class="fill" id="fill"></div></div>
+ </div>
+</header>
+
+<section class="panel band" id="phase" aria-live="polite">
+ <div class="in">
+  <div class="phead"><div><div class="k" id="pk"></div><h2 id="pt"></h2></div><p id="pd"></p></div>
+  <ul class="steps" id="steps"></ul>
+  <div class="pnav"><button class="btn" id="prev">Previous phase</button><button class="btn solid" id="next">Next phase</button></div>
+ </div>
+</section>
+
+<section class="launch band" id="launch">
+ <div class="in">
+  <div class="lintro"><h2>We don't just list your home. We launch it.</h2><p>Your home is released in three deliberate stages, so the right buyers hear about it first and momentum builds before it ever hits the open market.</p></div>
+  <div class="lgrid" id="lgrid"></div>
+ </div>
+</section>
+
+<section class="get band" id="get">
+ <div class="in">
+  <div class="lintro"><h2>What you'll <b style="font-weight:400;color:var(--y)">actually see</b>.</h2><p>We don't ask you to take our word for it. While your home is on the market, here is what you and every showing agent get from us.</p></div>
+  <div class="phones">
+   <div><div class="phone"><div class="scr">
+     <div class="m-hero"><small>For sale · Your neighborhood</small><b>Your home's own page, with <i>its best features</i> up front.</b></div>
+     <div class="m-price">$ Your price</div>
+     <div class="m-tabs"><span>The basics</span><span>Monthly costs</span><span>Building</span></div>
+     <div class="m-row"><span>Bedrooms · baths</span><span>✓</span></div><div class="m-row"><span>Building rules</span><span>✓</span></div><div class="m-row"><span>Transit nearby</span><span>✓</span></div>
+     <div class="m-lock">🔒 Agents, tap here for the showing sheet</div>
+   </div></div><div class="cap"><h3>Your home's own page</h3><p>Photos, floor plan, building facts and the neighborhood, plus a private sheet so every showing agent knows your home.</p></div></div>
+   <div><div class="phone"><div class="scr">
+     <div class="m-bars"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+     <div class="m-rep"><small>Buyers are interested</small><div class="big">3×</div><p>more saves than similar homes</p>
+      <div class="m-row" style="margin:14px 0 0"><span>Saves</span><span>vs. similar</span></div><div class="m-row" style="margin:0"><span>Messages</span><span>vs. similar</span></div><div class="m-row" style="margin:0"><span>Showings</span><span>+ feedback</span></div></div>
+   </div></div><div class="cap"><h3>Your report, every Monday</h3><p>Tap through it on your phone: views, saves, showings, feedback and where your price stands.</p></div></div>
+   <div><div class="phone"><div class="scr">
+     <div class="m-log"><small>Your showing log</small>
+      <table><tr><th>Date</th><th>Agent</th><th>Feedback</th></tr>
+      <tr><td>Mon</td><td>Inquiry</td><td>Asked about fees</td></tr><tr><td>Tue</td><td>Showing</td><td>Loved the light</td></tr><tr><td>Thu</td><td>Showing</td><td>2nd visit asked</td></tr><tr><td>Sat</td><td>Open house</td><td>6 groups</td></tr><tr><td>Sun</td><td>Inquiry</td><td>Asked about rules</td></tr></table></div>
+   </div></div><div class="cap"><h3>Every inquiry and showing, logged</h3><p>Every agent who asks gets an answer, and every showing and piece of feedback is recorded for you.</p></div></div>
+  </div>
+  <p class="note">Illustrations only. Your page and reports use your home's real photos and numbers.</p>
+ </div>
+</section>
+
+<section class="band" id="team">
+ <div class="in team">
+  <div><h2>Your team.</h2><p>When you list with the JTC Team, you get two experienced agents working your sale, backed by everything Compass offers. You will always know who to call and what happens next.</p></div>
+  <div class="mem"><img src="tak.jpg" alt="Takee Brockman"><h3>Takee Brockman</h3><div class="r">JTC Team at Compass</div>
+   <div class="stats"><div><b>1,000+</b><small>Total transactions</small></div><div><b>$75M+</b><small>Sales volume</small></div><div><b>8</b><small>Years in real estate</small></div></div></div>
+  <div class="mem"><img src="john.jpg" alt="John Chubet"><h3>John Chubet</h3><div class="r">JTC Team at Compass</div>
+   <div class="stats"><div><b>500+</b><small>Total transactions</small></div><div><b>$500M+</b><small>Sales volume</small></div><div><b>15+</b><small>Years in real estate</small></div></div></div>
+ </div>
+</section>
+
+<section class="ready band" id="ready">
+ <div class="in rgrid">
+  <div><h2>Before we meet.</h2>
+   <ul class="chk" id="chk"></ul>
+  </div>
+  <div class="contact"><h2>Questions before then?</h2>
+   <p>Reach out anytime. There is no such thing as a small question when you're selling your home.</p>
+   <div class="lines">
+    <div><span>Mobile</span><a href="tel:+16468419138">646.841.9138</a></div>
+    <div><span>Email</span><a href="mailto:Takee.Brockman@compass.com">Takee.Brockman@compass.com</a></div>
+    <div><span>Instagram</span><a href="https://www.instagram.com/brock_the_house/">@brock_the_house</a></div>
+   </div>
+   <a class="btn" href="mailto:Takee.Brockman@compass.com?subject=Question%20about%20selling%20my%20home">Email our team</a>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+ <div class="in"><span>JTC Team at Compass · New York</span><span>This guide is for general information. Every sale is different, and we'll tailor the plan to your home.</span></div>
+</footer>
+
+<script>
+{
+const P=[
+ {nm:"Prepare",wk:"Before we list",k:"Phase 1 of 4",t:"We get everything right before anyone sees it.",d:"The first impression only happens once. This is where we set the price, prepare the home and build the plan, so that launch day runs flawlessly.",s:[
+  ["Set the right price","We study recent sales in your building and neighborhood, plus current competition, to recommend the asking price that gets your home sold.","Price is the single biggest factor in how fast a home sells and for how much. Starting right protects your leverage."],
+  ["Prepare and stage the home","We walk through together, help you declutter and prepare, and schedule staging if it makes sense for your home.","Buyers decide in seconds. A clean, styled home photographs better and sells for more."],
+  ["Professional photos and floor plan","We schedule a professional photo shoot and floor plan, original or redrawn, with digital staging where it helps.","Nearly every buyer meets your home online first. This is your home's first showing."],
+  ["Get the building documents in order","We send a questionnaire to your managing agent and gather the offering plan, amendments, financials, house rules and bylaws. We also confirm maintenance or common charges, taxes and any assessments.","Buyers and their attorneys will ask for all of it. Having it ready before they do keeps the deal moving."],
+  ["Confirm financeability","We confirm whether your building is approved for buyer financing and note any rules on financing, sublets or pied-à-terre use.","It widens the pool of qualified buyers and prevents surprises late in the deal."],
+  ["Plan access and showings","We coordinate with your building on showing rules and set a routine that works for you, whether the home is owner or tenant occupied.","You stay in control of your schedule, and no buyer is turned away for lack of access."],
+  ["Reach the neighbors first","We reach out to neighbors in your building and the surrounding blocks and invite them to a private preview.","Neighbors often know someone who wants to move into the building."],
+  ["Build the marketing","We plan a signature open house, create a QR code that brings buyers straight to us, order print materials and line up featured ads on the highest-traffic real estate sites.","Buyers see your home everywhere they are looking, from day one."],
+  ["Set up your Monday report and showing log","We set up a log for every inquiry, showing and piece of feedback, and the Monday report you will get each week your home is on the market.","You will never wonder what's happening with your sale."],
+  ["Build your home's own page","Your home gets its own page with the photos, floor plan, building details and neighborhood, plus a private sheet for showing agents with how to get in and what to tell their buyers.","Every agent who shows your home presents it the way we would."]
+ ]},
+ {nm:"Launch",wk:"On the market",k:"Phase 2 of 4",t:"We release your home in stages and keep you informed.",d:"Your home goes out to the right buyers in the right order. Then we manage every showing and offer and keep you updated along the way.",s:[
+  ["Private Exclusive, then Coming Soon","We first share your home privately with Compass agents and their buyers, then build anticipation as Coming Soon.","Early interest creates momentum and can surface a buyer before the open market."],
+  ["Go live everywhere","Your home launches on Compass, the RLS and StreetEasy, and is syndicated to Zillow, Realtor.com and dozens of partner sites.","Maximum exposure to every active buyer and agent in New York and beyond."],
+  ["Showings and the open house","We run every showing and our signature open house, and prepare a polished feature sheet for each visitor.","Every buyer gets the same strong presentation of your home."],
+  ["Every inquiry answered and logged","Each agent who asks about your home gets a reply with your home's page and how showings work, and every inquiry, showing and piece of feedback goes into your log.","No interested buyer slips through the cracks."],
+  ["Your report every Monday","A short report you tap through on your phone: views, saves and messages compared to similar homes, every showing and the feedback, and where your price stands against recent sales. Then we talk through it together.","Decisions are based on real data, never on guesswork."],
+  ["Evaluate every offer","We review each offer with you, beyond the price: the buyer's finances, contingencies, timing and how well they will present to the board.","The highest number isn't always the best offer. We protect your interests."]
+ ]},
+ {nm:"Under contract",wk:"Accepted offer",k:"Phase 3 of 4",t:"We protect your deal all the way to the closing table.",d:"An accepted offer is the start of the real work. In New York, the board package and approval are where deals are won or lost, and we manage every step.",s:[
+  ["Negotiate the strongest terms and sign contract","We negotiate price and terms on your behalf, then work with the attorneys until the contract is signed by both sides and the buyer's deposit is in escrow.","Experienced negotiation keeps more money in your pocket, and a signed contract locks in your buyer."],
+  ["Prepare and submit the board package","We work with the buyer's agent to assemble a complete, polished board package and review every page before it goes to the managing agent. For condos, we handle the right of first refusal waiver.","An incomplete or sloppy package is the most common cause of delays. Ours goes in right the first time."],
+  ["Board interview and approval","For co-ops, we help the buyer prepare for the board interview and follow up until the decision comes in.","A well-prepared buyer makes a strong impression and keeps your closing on schedule."],
+  ["Track financing and the appraisal","We stay in touch with the buyer's lender and attorney until the mortgage commitment and appraisal are in hand.","Each step has a deadline. We track them all, so you don't have to."],
+  ["Final walk-through","We arrange the buyer's walk-through of the home before closing.","A smooth walk-through means a smooth closing day."]
+ ]},
+ {nm:"Sold",wk:"Closing day",k:"Phase 4 of 4",t:"We get you to the finish line.",d:"The last stretch is about details. We take care of them so you can focus on what's next.",s:[
+  ["Schedule the closing","We set the closing date with the attorneys and the managing agent and confirm it works for you.","No last-minute scrambling or crossed wires."],
+  ["Review closing documents in advance","If you'd like, we go through the closing documents with you before the day.","You walk into closing knowing exactly what you're signing."],
+  ["Celebrate","We hand over the keys and congratulate you on the sale of your home.","Then we stay in touch, for whatever comes next."]
+ ]}
+];
+const L=[
+ ["Private Exclusive","Your home is shared privately with Compass agents and their buyers before it goes public. We test the price and gather feedback quietly."],
+ ["Coming Soon","We build anticipation with buyers and agents ahead of launch, and line up showings for day one."],
+ ["Live on market","Full launch on Compass, the RLS, StreetEasy and the major listing sites, with featured ads, an open house and neighbor outreach working together."]
+];
+const C=["Mortgage information (lender and payoff balance)","Monthly maintenance or common charges, and taxes","Building documents, if you have them (offering plan, financials, house rules)","Any questions or concerns you'd like us to cover"];
+const $=i=>document.getElementById(i);
+let cur=0;
+$('path').insertAdjacentHTML('beforeend',P.map((p,i)=>`<button class="ph" role="tab" id="t${i}" aria-controls="phase"><span class="dot">${i+1}</span><span class="nm">${p.nm}</span><span class="wk">${p.wk}</span></button>`).join(''));
+function show(i,scroll){
+ cur=i;const p=P[i];
+ $('pk').textContent=p.k;$('pt').textContent=p.t;$('pd').textContent=p.d;
+ $('steps').innerHTML=p.s.map((s,j)=>`<li class="step${j==0?' open':''}"><button aria-expanded="${j==0}"><span class="n">${j+1}</span><span class="t">${s[0]}</span><span class="pl"></span></button><div class="body"><div><div class="two"><div><h4>What we do</h4><p>${s[1]}</p></div><div><h4>Why it matters to you</h4><p>${s[2]}</p></div></div></div></div></li>`).join('');
+ P.forEach((_,j)=>{const b=$('t'+j);b.setAttribute('aria-selected',j==i);b.classList.toggle('done',j<i)});
+ $('fill').style.width=(i/(P.length-1)*100*.78)+'%';
+ $('prev').hidden=i==0;
+ $('next').textContent=i==P.length-1?'See how we launch it':'Next phase: '+P[i+1].nm;
+ if(scroll)$('phase').scrollIntoView();
+}
+$('path').addEventListener('click',e=>{const b=e.target.closest('.ph');if(b)show(+b.id.slice(1),true)});
+$('path').addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){const n=(cur+(e.key=='ArrowRight'?1:P.length-1))%P.length;show(n);$('t'+n).focus()}});
+$('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const li=b.parentNode,o=!li.classList.contains('open');li.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+$('prev').onclick=()=>show(cur-1,true);
+$('next').onclick=()=>cur==P.length-1?$('launch').scrollIntoView():show(cur+1,true);
+$('lgrid').innerHTML=L.map((l,i)=>`<div class="lg${i==2?' live':''}"><div class="s">${i+1}</div><h3>${l[0]}</h3><p>${l[1]}</p></div>`).join('');
+$('chk').innerHTML=C.map((c,i)=>`<li><label><input type="checkbox" id="c${i}"><span>${c}</span></label></li>`).join('');
+let saved={};try{saved=JSON.parse(localStorage.getItem('cs-nyc-chk')||'{}')}catch(e){}
+C.forEach((_,i)=>{const x=$('c'+i);x.checked=!!saved[i];x.onchange=()=>{saved[i]=x.checked;try{localStorage.setItem('cs-nyc-chk',JSON.stringify(saved))}catch(e){}}});
+function who(){const h=decodeURIComponent(location.hash.slice(1));const m=/^for-([a-z0-9-]+)$/i.exec(h);
+ if(m){$('who').textContent=m[1].split('-').map(w=>w=='and'?'&':w[0].toUpperCase()+w.slice(1)).join(' ');$('for').hidden=false}else $('for').hidden=true}
+addEventListener('hashchange',who);who();
+show(0);
+}
+</script>
+</body>
+</html>
