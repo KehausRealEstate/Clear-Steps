@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>350 East 62nd Street #1N · Lenox Hill</title>
+<meta name="claude:search" content="A property page for one apartment for sale: photo hero and gallery, key facts in tabs (basics, monthly costs, building, rules), floor plan, nearby transit, a showing request button, the listing team, and a locked quick sheet for showing agents. Black and white with muted gold.">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--y:#c9a961;--yd:#a8873f;--bg:#fff;--ink:#0b0b0b;--gr:#666;--ln:#e2e2e2;--st:#f4f1ea}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Jost,Futura,sans-serif;font-weight:300;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+.k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--yd);margin:0 0 10px}
+p{max-width:66ch}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,16px);background:#000}
+nav img{height:32px}
+nav a{color:#000;background:var(--y);text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px}
+.hero{background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.15) 65%),url(p2.jpg) center/cover,#000;color:#fff;min-height:min(80vh,680px);display:flex;align-items:flex-end}
+.hero .in{width:100%}
+.hero h1{font-size:clamp(32px,5.4vw,56px);max-width:20ch;margin-bottom:14px}
+.hero h1 b{font-weight:400;color:var(--y)}
+.hero .sub{color:#d4d4d4;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.pricebar{background:#000;color:#fff;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;justify-content:center;padding:18px 16px;border-top:1px solid #222}
+.pricebar .big{font-size:36px;color:var(--y)}
+.pricebar span{color:#bdbdbd;font-size:15px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px max(5vw,16px);background:#000}
+.gal img{height:min(52vw,320px);width:auto;scroll-snap-align:start;cursor:zoom-in}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.tabs button{font:500 14px Inter,sans-serif;padding:10px 16px;border:1px solid var(--ln);background:#fff;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:#000;color:#fff;border-color:#000}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;border-top:1px solid var(--ln)}
+.facts div{padding:14px 4px;border-bottom:1px solid var(--ln)}
+.facts[hidden],[hidden]{display:none!important}
+.facts b{display:block;font-weight:500;font-size:17px}
+.facts small{color:var(--gr);font-size:13px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;align-items:start}
+.fp{background:#fff;border:1px solid var(--ln);padding:12px}.fp img{width:100%;height:auto;display:block}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--ln)}
+.list li span:last-child{color:var(--gr);white-space:nowrap}
+.cta{background:#000;color:#fff;text-align:center}
+.cta p{margin:10px auto 22px;color:#cfcfcf}
+.btn{display:inline-block;background:var(--y);color:#000;text-decoration:none;font-weight:600;padding:14px 26px;margin:4px}
+.btn.o{background:none;color:#fff;border:1px solid #555}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+.mem{display:flex;gap:16px;align-items:center}
+.mem img{width:84px;height:84px;border-radius:50%;object-fit:cover}
+.mem h3{font-size:22px}.mem small{color:var(--gr)}
+footer{background:#000;color:#9a9a9a;font-size:13px;padding:22px max(5vw,16px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.agentband{background:#111;border-top:1px solid #2a2a2a;padding:22px max(5vw,16px);display:flex;justify-content:center;align-items:center;gap:14px 22px;flex-wrap:wrap;color:#fff;text-align:center}
+.agentband span{font-family:Jost,sans-serif;font-size:22px;font-weight:300}
+.lock{background:var(--y);border:0;color:#000;font:600 16px Inter,sans-serif;padding:14px 24px;cursor:pointer;display:inline-flex;gap:10px;align-items:center}.lock:hover{background:#d8bc7c}
+dialog{border:0;padding:0;max-width:min(860px,94vw);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.dh{background:#000;color:#fff;padding:20px 22px;display:flex;justify-content:space-between;gap:12px}
+.dh h3{font-size:26px}.dh p{margin:4px 0 0;color:#bdbdbd;font-size:14px}
+.x{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.db{padding:20px 22px}
+.code{display:flex;gap:8px;margin-top:12px}.code input{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--ln);width:10em}
+.code button{background:#000;color:#fff;border:0;padding:10px 16px;font-weight:600;cursor:pointer}
+.err{color:#a33;font-size:14px;min-height:1.4em}
+.show{background:#111;color:#fff;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-bottom:18px}
+.show div{border:1px solid #333;padding:12px;font-size:14px}.show b{color:var(--y)}
+.chk{list-style:none;padding:0;margin:0}.chk li{padding:7px 0 7px 22px;position:relative;font-size:14.5px;border-bottom:1px solid var(--ln)}
+.chk li:before{content:"✓";position:absolute;left:0;color:var(--yd)}
+.note{font-size:13px;color:var(--gr);margin-top:14px}
+#big{max-width:96vw}#big img{width:100%;height:auto;display:block}
+</style>
+</head>
+<body>
+
+<nav><img src="logo.png" alt="JTC Team at Compass"><a href="#showing">Request a showing</a></nav>
+
+<header class="hero"><div class="in band" style="padding-bottom:36px">
+  <p class="sub">For sale · Condo · Lenox Hill</p>
+  <h1>A loft-scale studio with <b>13-foot ceilings</b> and a sleeping loft, in the heart of Lenox Hill.</h1>
+  <p class="sub" style="text-transform:none;letter-spacing:0">350 East 62nd Street #1N, New York, NY 10065</p>
+</div></header>
+<div class="pricebar"><div class="big">$475,000</div><span>Studio · 1 bath · 500 ft² · 3 rooms</span><span>$729/mo common charges · $673/mo taxes</span></div>
+<div class="gal" id="gal">
+  <img src="p2.jpg" alt="Living room with double-height ceiling and kitchen"><img src="p1.jpg" alt="Living area with oversized windows"><img src="p3.jpg" alt="Sleeping loft"><img src="p5.jpg" alt="Spiral stair to the loft"><img src="p4.jpg" alt="Bathroom"><img src="p6.jpg" alt="Main room"><img src="p7.jpg" alt="Loft"><img src="floorplan.jpg" alt="Floor plan">
+</div>
+
+<section class="band"><div class="in">
+  <p class="k">The home at a glance</p>
+  <h2>Pick what you want to see.</h2>
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" aria-selected="true" data-t="basics">The basics</button>
+    <button role="tab" aria-selected="false" data-t="money">Monthly costs</button>
+    <button role="tab" aria-selected="false" data-t="bldg">The building</button>
+    <button role="tab" aria-selected="false" data-t="rules">Buying rules</button>
+  </div>
+  <div class="facts" data-p="basics">
+    <div><b>Studio with sleeping loft</b><small>3 rooms, 1 bath</small></div>
+    <div><b>13-foot ceilings</b><small>Oversized windows in the main room</small></div>
+    <div><b>500 ft²</b><small>$950 per ft²</small></div>
+    <div><b>Renovated</b><small>Hardwood floors, designer bath, oversized vanity</small></div>
+    <div><b>Kitchen</b><small>Caesarstone counters, stainless steel appliances</small></div>
+    <div><b>Condo</b><small>Lenox Hill, resale</small></div>
+  </div>
+  <div class="facts" data-p="money" hidden>
+    <div><b>$729 / month</b><small>Common charges</small></div>
+    <div><b>$673 / month</b><small>Real estate taxes</small></div>
+    <div><b>Capital assessment</b><small>Ongoing, funding building projects such as the roof. Ask us for the current letter.</small></div>
+    <div><b>No flip tax</b><small>Per the managing agent</small></div>
+    <div><b>No buyer reserve contribution</b><small>Per the managing agent</small></div>
+  </div>
+  <div class="facts" data-p="bldg" hidden>
+    <div><b>93 units, 6 stories</b><small>350 East 62nd Street</small></div>
+    <div><b>Door attendants</b><small>Full-time security at the front desk</small></div>
+    <div><b>Two elevators</b><small>Live-in super</small></div>
+    <div><b>Laundry room</b><small>6th floor. No in-unit washer/dryer.</small></div>
+    <div><b>Trash chute and compactor</b><small>Recycling on each floor</small></div>
+    <div><b>Pets allowed</b><small>One pet per unit</small></div>
+    <div><b>Cooling</b><small>Window units allowed</small></div>
+    <div><b>Local Law 11</b><small>Completed in 2026</small></div>
+  </div>
+  <div class="facts" data-p="rules" hidden>
+    <div><b>LLC purchases allowed</b><small>Per the managing agent</small></div>
+    <div><b>Parents buying for children</b><small>Allowed. Guarantors allowed.</small></div>
+    <div><b>No rental cap</b><small>Sublet applications through Domecile</small></div>
+    <div><b>Financing</b><small>No set minimum down payment</small></div>
+    <div><b>Right of first refusal</b><small>Yes, held by the condo</small></div>
+    <div><b>No pending litigation</b><small>Per the managing agent</small></div>
+  </div>
+  <p class="note">Building details come from the managing agent (October 2026). Buyers should confirm everything with their attorney.</p>
+</div></section>
+
+<section class="band" style="background:var(--st)"><div class="in two">
+  <div>
+    <p class="k">The area</p>
+    <h2>Living in Lenox Hill.</h2>
+    <p>Trader Joe's, Bloomingdale's and TJ Maxx are all within walking distance, along with some of the neighborhood's best restaurants.</p>
+    <ul class="list">
+      <li><span>N, R, W, 4, 5, 6 at Lexington Av/59th St</span><span>0.26 mi</span></li>
+      <li><span>F, Q at Lexington Av/63rd St</span><span>0.36 mi</span></li>
+      <li><span>Q at 72nd St</span><span>0.38 mi</span></li>
+      <li><span>6 at 68th St–Hunter College</span><span>0.45 mi</span></li>
+      <li><span>E, M, 6 at Lexington Av–53rd St</span><span>0.5 mi</span></li>
+    </ul>
+    <p class="note">Distances from StreetEasy.</p>
+  </div>
+  <div class="fp"><img src="floorplan.jpg" alt="Floor plan of unit 1N: main floor living room and kitchen, loft above"></div>
+</div></section>
+
+<section class="band cta" id="showing"><div class="in">
+  <p class="k">See it in person</p>
+  <h2>Request a showing.</h2>
+  <p>Every showing is with Tak or a colleague from our team. Text is the fastest way to reach us.</p>
+  <a class="btn" href="sms:+16468419138">Text Tak · 646.841.9138</a>
+  <a class="btn o" href="mailto:takee.brockman@compass.com?subject=Showing%20request%3A%20350%20East%2062nd%20Street%20%231N">Email us</a>
+</div></section>
+
+<section class="band"><div class="in">
+  <p class="k">Listed by</p>
+  <div class="team">
+    <div class="mem"><img src="tak.jpg" alt="Takee Brockman"><div><h3>Takee Brockman</h3><small>Licensed Associate Real Estate Broker<br>JTC Team at Compass</small></div></div>
+    <div class="mem"><img src="john.jpg" alt="John Chubet"><div><h3>John Chubet</h3><small>Licensed Associate Real Estate Broker<br>JTC Team at Compass</small></div></div>
+  </div>
+</div></section>
+
+<div class="agentband"><span>Showing this home?</span><button class="lock" id="lockBtn">🔒 Agents, tap here for the showing sheet</button></div>
+<footer><span>Listing by Compass · 110 5th Avenue, New York, NY 10011. Information is deemed reliable but not guaranteed.</span></footer>
+
+<dialog id="agent">
+  <div class="dh"><div><p class="k" style="color:var(--y)">For showing agents</p><h3>350 East 62nd Street #1N</h3><p>You're showing this one. Here's how to get in and what to tell your buyers.</p></div><button class="x" aria-label="Close" data-close>×</button></div>
+  <div class="db" id="gate">
+    <p>Enter the code from our message to unlock the agent sheet.</p>
+    <form class="code" id="codeForm"><input id="code" inputmode="numeric" autocomplete="off" aria-label="Agent code"><button>Unlock</button></form>
+    <div class="err" id="err"></div>
+  </div>
+  <div class="db" id="sheet" hidden>
+    <div class="show">
+      <div><b>1 · Getting in</b><br>Tak or a colleague from our team meets you for every showing. Text 646.841.9138 to book.</div>
+      <div><b>2 · At the building</b><br>We alert the front desk in advance and escort everyone from the lobby to the unit.</div>
+      <div><b>3 · Compensation</b><br>Buyer's agent compensation: 2%.</div>
+    </div>
+    <div class="two">
+      <div><h3 style="font-size:20px;margin-bottom:8px">Things to know</h3><ul class="chk">
+        <li>Studio with a sleeping loft reached by a spiral stair. 500 ft², 1 bath.</li>
+        <li>13-foot ceilings and oversized windows in the main room.</li>
+        <li>First-floor unit. There are beams across the loft ceiling, so mention them before buyers go up.</li>
+        <li>$729/mo common charges and $673/mo taxes, plus an ongoing capital assessment. Ask us for the letter.</li>
+        <li>No in-unit washer/dryer. The laundry room is on the 6th floor.</li>
+      </ul></div>
+      <div><h3 style="font-size:20px;margin-bottom:8px">What to tell your buyers</h3><ul class="chk">
+        <li>Loft-like volume and light that's rare for an Upper East Side studio.</li>
+        <li>Renovated, with a Caesarstone kitchen, stainless appliances and a designer bath.</li>
+        <li>Investor-friendly: LLC purchases allowed and no rental cap.</li>
+        <li>No flip tax and no buyer reserve contribution.</li>
+        <li>Parents can buy for children, and guarantors are allowed.</li>
+        <li>Door attendants, two elevators, live-in super. One pet allowed.</li>
+      </ul></div>
+    </div>
+    <p class="note">Questions or offers: text Tak at 646.841.9138.</p>
+  </div>
+</dialog>
+
+<dialog id="big"><img id="bigImg" alt=""></dialog>
+
+<script>
+{
+const T=document.getElementById('tabs');
+T.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  T.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('[data-p]').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t);});
+const A=document.getElementById('agent');
+document.getElementById('lockBtn').onclick=()=>A.showModal();
+A.querySelector('[data-close]').onclick=()=>A.close();
+document.getElementById('codeForm').onsubmit=e=>{e.preventDefault();
+  if(document.getElementById('code').value.trim()==='350'){document.getElementById('gate').hidden=true;document.getElementById('sheet').hidden=false;}
+  else document.getElementById('err').textContent='That code did not match. Check the message from our team.';};
+const B=document.getElementById('big'),BI=document.getElementById('bigImg');
+document.getElementById('gal').addEventListener('click',e=>{if(e.target.tagName!=='IMG')return;BI.src=e.target.src;BI.alt=e.target.alt;B.showModal();});
+B.addEventListener('click',()=>B.close());
+}
+</script>
+</body>
+</html>
